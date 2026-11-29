@@ -1,0 +1,6 @@
+#!/bin/sh
+
+uci set wireless.radio0.log_level='0'
+uci commit wireless
+
+exit 0
