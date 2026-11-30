@@ -120,6 +120,7 @@ detect_mac80211() {
 			set wireless.radio${devidx}.txpower=16
 			set wireless.radio${devidx}.frag=2346
 			set wireless.radio${devidx}.rts=2347
+			set wireless.radio${devidx}.log_level=0
 
 			set wireless.default_radio${devidx}=wifi-iface
 			set wireless.default_radio${devidx}.device=radio${devidx}
